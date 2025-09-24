@@ -1,0 +1,1063 @@
+Using pre-set license
+Built from '2022.3/release' branch; Version is '2022.3.12f1 (4fe6e059c7ef) revision 5236448'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.22631) 64bit Education' Language: 'en' Physical Memory: 32452 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.3.12f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker2
+-projectPath
+C:/Users/mcolakog/Documents/steamvr/VRDOT/VRDots Final Final Final/VRDots Final Final Final
+-logFile
+Logs/AssetImportWorker2.log
+-srvPort
+55817
+Successfully changed project path to: C:/Users/mcolakog/Documents/steamvr/VRDOT/VRDots Final Final Final/VRDots Final Final Final
+C:/Users/mcolakog/Documents/steamvr/VRDOT/VRDots Final Final Final/VRDots Final Final Final
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [39116] Host "[IP] 10.27.204.194 [Port] 0 [Flags] 2 [Guid] 3094040681 [EditorId] 3094040681 [Version] 1048832 [Id] WindowsEditor(7,2MD3333MV7) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [39116] Host "[IP] 10.27.204.194 [Port] 0 [Flags] 2 [Guid] 3094040681 [EditorId] 3094040681 [Version] 1048832 [Id] WindowsEditor(7,2MD3333MV7) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+[Physics::Module] Initialized MultithreadedJobDispatcher with 23 workers.
+Refreshing native plugins compatible for Editor in 626.16 ms, found 14 plugins.
+Preloading 1 native plugins for Editor in 5.89 ms.
+Initialize engine version: 2022.3.12f1 (4fe6e059c7ef)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.12f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/mcolakog/Documents/steamvr/VRDOT/VRDots Final Final Final/VRDots Final Final Final/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4060 Ti (ID=0x2803)
+    Vendor:   NVIDIA
+    VRAM:     7949 MB
+    Driver:   32.0.15.6094
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.12f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.12f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.12f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56800
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.12f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.12f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.006891 seconds.
+- Loaded All Assemblies, in  0.205 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.152 seconds
+Domain Reload Profiling: 356ms
+	BeginReloadAssembly (63ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (0ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (80ms)
+		LoadAssemblies (61ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (79ms)
+			TypeCache.Refresh (78ms)
+				TypeCache.ScanAssembly (69ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (152ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (118ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (1ms)
+			ProcessInitializeOnLoadAttributes (74ms)
+			ProcessInitializeOnLoadMethodAttributes (34ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.412 seconds
+Refreshing native plugins compatible for Editor in 8.50 ms, found 14 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  0.397 seconds
+Domain Reload Profiling: 808ms
+	BeginReloadAssembly (88ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (12ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (26ms)
+	LoadAllAssembliesAndSetupDomain (272ms)
+		LoadAssemblies (205ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (119ms)
+			TypeCache.Refresh (103ms)
+				TypeCache.ScanAssembly (91ms)
+			ScanForSourceGeneratedMonoScriptInfo (12ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (398ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (304ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (42ms)
+			ProcessInitializeOnLoadAttributes (223ms)
+			ProcessInitializeOnLoadMethodAttributes (28ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Refreshing native plugins compatible for Editor in 14.23 ms, found 14 plugins.
+Preloading 1 native plugins for Editor in 0.05 ms.
+Unloading 4092 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 74 unused Assets / (75.5 KB). Loaded Objects now: 4545.
+Memory consumption went from 149.6 MB to 149.5 MB.
+Total: 3.765000 ms (FindLiveObjects: 0.205100 ms CreateObjectMapping: 0.095000 ms MarkObjects: 3.365200 ms  DeleteObjects: 0.098500 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 756ad292c208cfabdd7b50bc23989ffe -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 14956704.795983 seconds.
+  path: Assets/Randomize Videos/(2) UN C3 V2.mp4
+  artifactKey: Guid(15f38c88a88060d4d883f2811261d5d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Randomize Videos/(2) UN C3 V2.mp4 using Guid(15f38c88a88060d4d883f2811261d5d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c5b747d5bb1cfc34d3830fd171f69a72') in 0.020738 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 41.798741 seconds.
+  path: Assets/Ordered Videos/Seq 1.mp4
+  artifactKey: Guid(49879df375943634cbb2b142bc973435) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Ordered Videos/Seq 1.mp4 using Guid(49879df375943634cbb2b142bc973435) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '47411d84a7aec2147e6fa5ea1cc0520f') in 0.007656 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Ordered Videos/Seq 5.mp4
+  artifactKey: Guid(2d43fdadbee666c4fa6f8daee3b138e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Ordered Videos/Seq 5.mp4 using Guid(2d43fdadbee666c4fa6f8daee3b138e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1aca84e1c64ac3b503e6ff4743793748') in 0.009094 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.302 seconds
+Refreshing native plugins compatible for Editor in 7.82 ms, found 14 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  0.581 seconds
+Domain Reload Profiling: 880ms
+	BeginReloadAssembly (106ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (22ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (17ms)
+	LoadAllAssembliesAndSetupDomain (149ms)
+		LoadAssemblies (193ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (11ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (581ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (265ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (38ms)
+			ProcessInitializeOnLoadAttributes (194ms)
+			ProcessInitializeOnLoadMethodAttributes (23ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 7.61 ms, found 14 plugins.
+Preloading 1 native plugins for Editor in 0.04 ms.
+Unloading 4053 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 58 unused Assets / (49.6 KB). Loaded Objects now: 4550.
+Memory consumption went from 146.7 MB to 146.6 MB.
+Total: 2.565300 ms (FindLiveObjects: 0.320700 ms CreateObjectMapping: 0.092900 ms MarkObjects: 2.068900 ms  DeleteObjects: 0.081300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 756ad292c208cfabdd7b50bc23989ffe -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  2.215 seconds
+Refreshing native plugins compatible for Editor in 9.09 ms, found 14 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  7.816 seconds
+Domain Reload Profiling: 10030ms
+	BeginReloadAssembly (97ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (21ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (18ms)
+	LoadAllAssembliesAndSetupDomain (2073ms)
+		LoadAssemblies (2110ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (10ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (7817ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (267ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (41ms)
+			ProcessInitializeOnLoadAttributes (193ms)
+			ProcessInitializeOnLoadMethodAttributes (23ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 11.82 ms, found 14 plugins.
+Preloading 1 native plugins for Editor in 0.03 ms.
+Unloading 4054 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 58 unused Assets / (49.5 KB). Loaded Objects now: 4554.
+Memory consumption went from 148.9 MB to 148.8 MB.
+Total: 2.007200 ms (FindLiveObjects: 0.180400 ms CreateObjectMapping: 0.054600 ms MarkObjects: 1.710200 ms  DeleteObjects: 0.061200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 756ad292c208cfabdd7b50bc23989ffe -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 180.349148 seconds.
+  path: Assets/New Randomized Videos/(2) CP V2 C2.mp4.mp4
+  artifactKey: Guid(662cfd53d7e6d624d9067cc7b8d608d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(2) CP V2 C2.mp4.mp4 using Guid(662cfd53d7e6d624d9067cc7b8d608d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0966742eed4e589ee1694a519ab3cf6a') in 0.007510 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 67.487542 seconds.
+  path: Assets/New Randomized Videos/(3) IC V1 C1.mp4.mp4
+  artifactKey: Guid(e13d8053f77513b45acfb3d26b0205c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(3) IC V1 C1.mp4.mp4 using Guid(e13d8053f77513b45acfb3d26b0205c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cff9ea64ca8e6dc49c4ed07f595ac304') in 0.000784 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 52.569938 seconds.
+  path: Assets/New Randomized Videos/(4) IC V2 C4.mp4.mp4
+  artifactKey: Guid(8c85a55ebdb6a7f428dc4c1956fbd724) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(4) IC V2 C4.mp4.mp4 using Guid(8c85a55ebdb6a7f428dc4c1956fbd724) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5ea4cb16f37b8d263798784f1de77cac') in 0.000777 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 29.087429 seconds.
+  path: Assets/New Randomized Videos/(5) IP V1 C2.mp4.mp4
+  artifactKey: Guid(8ad47d106e34c3d48a85d06822a7e788) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(5) IP V1 C2.mp4.mp4 using Guid(8ad47d106e34c3d48a85d06822a7e788) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '99282fc8bec9d87d499c5763f0d89081') in 0.000842 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 28.551083 seconds.
+  path: Assets/New Randomized Videos/(6) IP V2 C3.mp4.mp4
+  artifactKey: Guid(3054894f8f6f02b48814552e729c3ed8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(6) IP V2 C3.mp4.mp4 using Guid(3054894f8f6f02b48814552e729c3ed8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '12bfb603e0578888f03b2a49874809cd') in 0.000830 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 37.800273 seconds.
+  path: Assets/New Randomized Videos/(7) NM V1 C2.mp4.mp4
+  artifactKey: Guid(74654cd8e83f76c4a874772ecd12e824) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(7) NM V1 C2.mp4.mp4 using Guid(74654cd8e83f76c4a874772ecd12e824) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5ac4ba0657832953185329e44a4ad534') in 0.000861 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 28.920194 seconds.
+  path: Assets/New Randomized Videos/(8) NM V2 C3.mp4.mp4
+  artifactKey: Guid(130629f5378c9ee40916780cadb61b29) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(8) NM V2 C3.mp4.mp4 using Guid(130629f5378c9ee40916780cadb61b29) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '85a4dbb72d43caba0fb81e81b5e58bae') in 0.000726 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 27.385697 seconds.
+  path: Assets/New Randomized Videos/(9) UN V1 C2.mp4.mp4
+  artifactKey: Guid(f5fef686f6179464c85f115b858e09b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(9) UN V1 C2.mp4.mp4 using Guid(f5fef686f6179464c85f115b858e09b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fa6cb77d65f8ca61abb69d7f61636dae') in 0.000841 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 30.377377 seconds.
+  path: Assets/New Randomized Videos/(10) UN V2 C3.mp4.mp4
+  artifactKey: Guid(c3b08558acea72d439b7243e7e5cd8d2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(10) UN V2 C3.mp4.mp4 using Guid(c3b08558acea72d439b7243e7e5cd8d2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bee3c141ea0177d963424d757c30beed') in 0.000788 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 24.080076 seconds.
+  path: Assets/New Randomized Videos/(11) ST V1 C0.mp4.mp4
+  artifactKey: Guid(9dc49023a6d49fc47bec6efd6ddf577c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(11) ST V1 C0.mp4.mp4 using Guid(9dc49023a6d49fc47bec6efd6ddf577c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '22c815eaa905b436140a394265c90db9') in 0.000776 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 22.896638 seconds.
+  path: Assets/New Randomized Videos/(12) ST V2 C0.mp4
+  artifactKey: Guid(8f57d18fd8870e34fac804a189234a63) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(12) ST V2 C0.mp4 using Guid(8f57d18fd8870e34fac804a189234a63) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '127aed4c29f123474890f44606565501') in 0.000745 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 214.973853 seconds.
+  path: Assets/New Randomized Videos/(13) S0 V1 C0.mp4
+  artifactKey: Guid(f7efe40a0e6ca64468efe9fa718c835b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(13) S0 V1 C0.mp4 using Guid(f7efe40a0e6ca64468efe9fa718c835b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a30358cd97c774d31f8347aafb58de4d') in 0.001085 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 2.579251 seconds.
+  path: Assets/New Randomized Videos/(14) S0 V2 C0.mp4
+  artifactKey: Guid(78fbbe577cc943345a0f21f98c48ca20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(14) S0 V2 C0.mp4 using Guid(78fbbe577cc943345a0f21f98c48ca20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '016970ea34436f791079514d86c0ce35') in 0.000782 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 21.320608 seconds.
+  path: Assets/New Randomized Videos/(13) S0 V1 C0.mp4
+  artifactKey: Guid(f7efe40a0e6ca64468efe9fa718c835b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(13) S0 V1 C0.mp4 using Guid(f7efe40a0e6ca64468efe9fa718c835b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ab9af315624b83ba62a7be27ee5a5b7f') in 0.000770 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 22.266276 seconds.
+  path: Assets/New Randomized Videos/(14) S0 V2 C0.mp4
+  artifactKey: Guid(78fbbe577cc943345a0f21f98c48ca20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Randomized Videos/(14) S0 V2 C0.mp4 using Guid(78fbbe577cc943345a0f21f98c48ca20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ab47346ae859b7d51666c915093d0a80') in 0.000748 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.300 seconds
+Refreshing native plugins compatible for Editor in 8.01 ms, found 14 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  0.623 seconds
+Domain Reload Profiling: 922ms
+	BeginReloadAssembly (105ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (150ms)
+		LoadAssemblies (191ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (10ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (624ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (264ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (40ms)
+			ProcessInitializeOnLoadAttributes (192ms)
+			ProcessInitializeOnLoadMethodAttributes (21ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+Refreshing native plugins compatible for Editor in 8.06 ms, found 14 plugins.
+Preloading 1 native plugins for Editor in 0.06 ms.
+Unloading 4053 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 58 unused Assets / (49.7 KB). Loaded Objects now: 4558.
+Memory consumption went from 150.6 MB to 150.5 MB.
+Total: 2.007400 ms (FindLiveObjects: 0.163000 ms CreateObjectMapping: 0.075400 ms MarkObjects: 1.710500 ms  DeleteObjects: 0.057400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 756ad292c208cfabdd7b50bc23989ffe -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 3229.123617 seconds.
+  path: Assets/New Ordered Videos
+  artifactKey: Guid(3568abb663d5ff441b81007fe3018506) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos using Guid(3568abb663d5ff441b81007fe3018506) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '754a1dcd39cc462384e5d14f17e4cec8') in 0.003303 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 50.154724 seconds.
+  path: Assets/New Ordered Videos/Seq 0.mp4
+  artifactKey: Guid(766a62737a1dd7d4aa363614554e1b1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/Seq 0.mp4 using Guid(766a62737a1dd7d4aa363614554e1b1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '672b9a067f21d34960268d4fb7f670a9') in 0.006753 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.008883 seconds.
+  path: Assets/New Ordered Videos/Seq 2.mp4
+  artifactKey: Guid(0df4d319418dc7c449ac9c7503f4cb06) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/Seq 2.mp4 using Guid(0df4d319418dc7c449ac9c7503f4cb06) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fd8ac0a87c9217cddab569247357e07a') in 0.000784 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.006967 seconds.
+  path: Assets/New Ordered Videos/Seq 8.mp4
+  artifactKey: Guid(918efc3c12ada0e4183cf78d111076ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/Seq 8.mp4 using Guid(918efc3c12ada0e4183cf78d111076ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '56545ab4fbd3a38783a6c5ac6bee6b56') in 0.000932 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/New Ordered Videos/Seq 7.mp4
+  artifactKey: Guid(dd0361d735c3af94fb6111614546d80e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/Seq 7.mp4 using Guid(dd0361d735c3af94fb6111614546d80e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e00089341a11764141326050267a1832') in 0.000809 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.007478 seconds.
+  path: Assets/New Ordered Videos/Seq 13.mp4
+  artifactKey: Guid(73899c95213346b41ba7afdca86fed3c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/Seq 13.mp4 using Guid(73899c95213346b41ba7afdca86fed3c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '817ee4b91fc5be8fb94ab36496089310') in 0.000925 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/New Ordered Videos/Seq 9.mp4
+  artifactKey: Guid(1bc6e17571531574bb2bb2498fcd4813) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/Seq 9.mp4 using Guid(1bc6e17571531574bb2bb2498fcd4813) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '517b9bcd6d1830f33b35133105a7b32e') in 0.000654 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.000009 seconds.
+  path: Assets/New Ordered Videos/Seq 10.mp4
+  artifactKey: Guid(53234fbe1b97bb04d900f87bf104d10f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/Seq 10.mp4 using Guid(53234fbe1b97bb04d900f87bf104d10f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0523c869726bf8818276c11f91449aa7') in 0.000781 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 19.459046 seconds.
+  path: Assets/New Ordered Videos/New Seq 0.mp4
+  artifactKey: Guid(766a62737a1dd7d4aa363614554e1b1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 0.mp4 using Guid(766a62737a1dd7d4aa363614554e1b1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9a43e327478bdb5d16919a01b7f25459') in 0.000819 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 32.312799 seconds.
+  path: Assets/New Ordered Videos/New Seq 0.mp4
+  artifactKey: Guid(766a62737a1dd7d4aa363614554e1b1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 0.mp4 using Guid(766a62737a1dd7d4aa363614554e1b1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '079a285a87b70e30c91619ad2d15f83e') in 0.000833 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 134.544268 seconds.
+  path: Assets/New Ordered Videos/New Seq 1.mp4
+  artifactKey: Guid(5e49263096e75544cbd71ec1a834f283) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 1.mp4 using Guid(5e49263096e75544cbd71ec1a834f283) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '577aa26b261458ebdf561ae0b2e6e18b') in 0.001125 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 34.632713 seconds.
+  path: Assets/New Ordered Videos/New Seq 1.mp4
+  artifactKey: Guid(5e49263096e75544cbd71ec1a834f283) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 1.mp4 using Guid(5e49263096e75544cbd71ec1a834f283) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '12ed98032c3411b32e1e49677a96dcc0') in 0.000796 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 48.942175 seconds.
+  path: Assets/New Ordered Videos/New Seq 2.mp4
+  artifactKey: Guid(0df4d319418dc7c449ac9c7503f4cb06) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 2.mp4 using Guid(0df4d319418dc7c449ac9c7503f4cb06) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '972da59b69f461c952f4d4720a9f0dfa') in 0.000822 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 42.520754 seconds.
+  path: Assets/New Ordered Videos/New Seq 3.mp4
+  artifactKey: Guid(d790d2723c94ce74bad7e4f99a045e2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 3.mp4 using Guid(d790d2723c94ce74bad7e4f99a045e2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'da9fcde7c48ef0b2995f26ac4d085c40') in 0.000812 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 10.594012 seconds.
+  path: Assets/New Ordered Videos/New Seq 4.mp4
+  artifactKey: Guid(47485be85fc3c344b838141341dd21e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 4.mp4 using Guid(47485be85fc3c344b838141341dd21e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9823c0e96520c91aaa6468315bed787d') in 0.000771 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 47.513997 seconds.
+  path: Assets/New Ordered Videos/New Seq 4.mp4
+  artifactKey: Guid(47485be85fc3c344b838141341dd21e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 4.mp4 using Guid(47485be85fc3c344b838141341dd21e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '28f7cb798a3296331ef46b3169e6c7c6') in 0.000776 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 14.022238 seconds.
+  path: Assets/New Ordered Videos/New Seq 5.mp4
+  artifactKey: Guid(7238b77ea78815145b8d64bb58078613) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 5.mp4 using Guid(7238b77ea78815145b8d64bb58078613) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '776c22c6d3bf4d003a6eec01abfb3ca1') in 0.000757 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 33.713450 seconds.
+  path: Assets/New Ordered Videos/New Seq 5.mp4
+  artifactKey: Guid(7238b77ea78815145b8d64bb58078613) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 5.mp4 using Guid(7238b77ea78815145b8d64bb58078613) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dc632baea17bcc1dd39e17b59d742eab') in 0.001119 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 8.418705 seconds.
+  path: Assets/New Ordered Videos/New Seq 6.mp4
+  artifactKey: Guid(8bd5dcb986a721d4e9e41ef3b53b4b14) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 6.mp4 using Guid(8bd5dcb986a721d4e9e41ef3b53b4b14) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0b3da5263f3eb1a630c8ad77a0896f57') in 0.000729 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 34.378891 seconds.
+  path: Assets/New Ordered Videos/New Seq 6.mp4
+  artifactKey: Guid(8bd5dcb986a721d4e9e41ef3b53b4b14) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 6.mp4 using Guid(8bd5dcb986a721d4e9e41ef3b53b4b14) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0420688109c337ef15d1b75f6eb8df72') in 0.000808 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 9.220701 seconds.
+  path: Assets/New Ordered Videos/New Seq 7.mp4
+  artifactKey: Guid(dd0361d735c3af94fb6111614546d80e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 7.mp4 using Guid(dd0361d735c3af94fb6111614546d80e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c809427fadf462777e73301c5609f91d') in 0.000796 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 35.970210 seconds.
+  path: Assets/New Ordered Videos/New Seq 7.mp4
+  artifactKey: Guid(dd0361d735c3af94fb6111614546d80e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 7.mp4 using Guid(dd0361d735c3af94fb6111614546d80e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4967cd9b2972f3a6c5561d85f4bd4377') in 0.000901 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 13.507928 seconds.
+  path: Assets/New Ordered Videos/New Seq 8.mp4
+  artifactKey: Guid(918efc3c12ada0e4183cf78d111076ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 8.mp4 using Guid(918efc3c12ada0e4183cf78d111076ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0542658cfdd68842153fd918089ee0ce') in 0.000816 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 34.431745 seconds.
+  path: Assets/New Ordered Videos/New Seq 8.mp4
+  artifactKey: Guid(918efc3c12ada0e4183cf78d111076ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 8.mp4 using Guid(918efc3c12ada0e4183cf78d111076ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7aa4741975b3aea9c2f3345cbdbb7062') in 0.000711 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 28.529927 seconds.
+  path: Assets/New Ordered Videos/New Seq 9.mp4
+  artifactKey: Guid(1bc6e17571531574bb2bb2498fcd4813) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 9.mp4 using Guid(1bc6e17571531574bb2bb2498fcd4813) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c281956e5025fdbb64d5d49363f9903c') in 0.001075 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 33.929806 seconds.
+  path: Assets/New Ordered Videos/New Seq 9.mp4
+  artifactKey: Guid(1bc6e17571531574bb2bb2498fcd4813) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 9.mp4 using Guid(1bc6e17571531574bb2bb2498fcd4813) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd5e9796e1d5b23b130763238a19da513') in 0.000789 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 7.850130 seconds.
+  path: Assets/New Ordered Videos/New Seq 10.mp4
+  artifactKey: Guid(53234fbe1b97bb04d900f87bf104d10f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 10.mp4 using Guid(53234fbe1b97bb04d900f87bf104d10f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd6511fea2d056e9d006ad6b18e407527') in 0.000886 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 35.488633 seconds.
+  path: Assets/New Ordered Videos/New Seq 10.mp4
+  artifactKey: Guid(53234fbe1b97bb04d900f87bf104d10f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 10.mp4 using Guid(53234fbe1b97bb04d900f87bf104d10f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7f9708e4a2107058dbc61536e4d5a810') in 0.000870 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 10.670071 seconds.
+  path: Assets/New Ordered Videos/New Seq 11.mp4
+  artifactKey: Guid(c90abeb4df8bf9d4499dfaa1da12a20e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 11.mp4 using Guid(c90abeb4df8bf9d4499dfaa1da12a20e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0eea25872b4eaa5f1c122aefcb21a78c') in 0.000800 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 34.915868 seconds.
+  path: Assets/New Ordered Videos/New Seq 11.mp4
+  artifactKey: Guid(c90abeb4df8bf9d4499dfaa1da12a20e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 11.mp4 using Guid(c90abeb4df8bf9d4499dfaa1da12a20e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '47a5471d58f1bbb6d059b63c41eb7624') in 0.000735 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 7.589091 seconds.
+  path: Assets/New Ordered Videos/New Seq 12.mp4
+  artifactKey: Guid(7103c30110dc6d94b837dc308e829fe8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 12.mp4 using Guid(7103c30110dc6d94b837dc308e829fe8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3ace250ae089fbc19a235c81604d22cb') in 0.000751 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 41.994218 seconds.
+  path: Assets/New Ordered Videos/New Seq 12.mp4
+  artifactKey: Guid(7103c30110dc6d94b837dc308e829fe8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 12.mp4 using Guid(7103c30110dc6d94b837dc308e829fe8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b99401a13b7ab4d421a082a6d489348a') in 0.000914 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 7.949886 seconds.
+  path: Assets/New Ordered Videos/New Seq 13.mp4
+  artifactKey: Guid(73899c95213346b41ba7afdca86fed3c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 13.mp4 using Guid(73899c95213346b41ba7afdca86fed3c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '31f851eaf3b36afdfa9ff0648fcf0327') in 0.000733 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 34.451850 seconds.
+  path: Assets/New Ordered Videos/New Seq 13.mp4
+  artifactKey: Guid(73899c95213346b41ba7afdca86fed3c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 13.mp4 using Guid(73899c95213346b41ba7afdca86fed3c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9ab89b3d1259195ad1debda9468064a9') in 0.000823 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 14.105325 seconds.
+  path: Assets/New Ordered Videos/New Seq 14.mp4
+  artifactKey: Guid(6943dc0f381d3444f97a2308f64fc419) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 14.mp4 using Guid(6943dc0f381d3444f97a2308f64fc419) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '903a9fe17e3bf7dca58d5a573dfee3a8') in 0.000782 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 26.701960 seconds.
+  path: Assets/New Ordered Videos/New Seq 14.mp4
+  artifactKey: Guid(6943dc0f381d3444f97a2308f64fc419) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Ordered Videos/New Seq 14.mp4 using Guid(6943dc0f381d3444f97a2308f64fc419) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '205fece278a1938ec853771cf6944629') in 0.000845 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.289 seconds
+Refreshing native plugins compatible for Editor in 7.63 ms, found 14 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  0.613 seconds
+Domain Reload Profiling: 900ms
+	BeginReloadAssembly (102ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (17ms)
+	LoadAllAssembliesAndSetupDomain (143ms)
+		LoadAssemblies (181ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (10ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (613ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (259ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (40ms)
+			ProcessInitializeOnLoadAttributes (188ms)
+			ProcessInitializeOnLoadMethodAttributes (21ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 7.78 ms, found 14 plugins.
+Preloading 1 native plugins for Editor in 0.03 ms.
+Unloading 4053 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 58 unused Assets / (49.6 KB). Loaded Objects now: 4562.
+Memory consumption went from 152.5 MB to 152.4 MB.
+Total: 2.151400 ms (FindLiveObjects: 0.169800 ms CreateObjectMapping: 0.056300 ms MarkObjects: 1.867300 ms  DeleteObjects: 0.056900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 756ad292c208cfabdd7b50bc23989ffe -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.288 seconds
+Refreshing native plugins compatible for Editor in 7.96 ms, found 14 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  0.537 seconds
+Domain Reload Profiling: 824ms
+	BeginReloadAssembly (101ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (22ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (17ms)
+	LoadAllAssembliesAndSetupDomain (144ms)
+		LoadAssemblies (181ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (9ms)
+			TypeCache.Refresh (4ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (537ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (255ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (40ms)
+			ProcessInitializeOnLoadAttributes (184ms)
+			ProcessInitializeOnLoadMethodAttributes (21ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 8.57 ms, found 14 plugins.
+Preloading 1 native plugins for Editor in 0.04 ms.
+Unloading 4054 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 58 unused Assets / (49.6 KB). Loaded Objects now: 4566.
+Memory consumption went from 154.7 MB to 154.6 MB.
+Total: 2.215900 ms (FindLiveObjects: 0.227300 ms CreateObjectMapping: 0.073300 ms MarkObjects: 1.842800 ms  DeleteObjects: 0.071000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 756ad292c208cfabdd7b50bc23989ffe -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.282 seconds
+Refreshing native plugins compatible for Editor in 7.96 ms, found 14 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  0.621 seconds
+Domain Reload Profiling: 901ms
+	BeginReloadAssembly (100ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (23ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (18ms)
+	LoadAllAssembliesAndSetupDomain (137ms)
+		LoadAssemblies (176ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (10ms)
+			TypeCache.Refresh (4ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (621ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (259ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (40ms)
+			ProcessInitializeOnLoadAttributes (188ms)
+			ProcessInitializeOnLoadMethodAttributes (21ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 8.14 ms, found 14 plugins.
+Preloading 1 native plugins for Editor in 0.03 ms.
+Unloading 4054 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 58 unused Assets / (49.6 KB). Loaded Objects now: 4570.
+Memory consumption went from 156.6 MB to 156.6 MB.
+Total: 2.146400 ms (FindLiveObjects: 0.175300 ms CreateObjectMapping: 0.059500 ms MarkObjects: 1.853200 ms  DeleteObjects: 0.057600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 756ad292c208cfabdd7b50bc23989ffe -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 

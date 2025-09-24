@@ -1,0 +1,25 @@
+Randomized Videos: The blue dots are between these timestamps as recorded
+in seconds and miliseconds from the start of the video:
+(1): |5:42 - 5:46|, |9:17 - 9:21|
+(2): |3:21 - 3:25|, |6:11 - 6:15|, |10:36 - 10:40|
+(3): |3:03 - 3:07|
+(4): |6:34 - 6:38|, |10:09 - 10:13|
+(5): |3:24 - 3:28|
+(6): |3:13 - 3:17|, |5:28 - 5:32|, |8:43 - 8:47|
+
+Randomized Video Lengths:
+(1): 11 seconds
+(2): 11 seconds
+(3): 11 seconds
+(4): 11 seconds
+(5): 11 seconds
+(6): 11 seconds
+
+Ordered Video Lengths:
+(0): 45 seconds
+(1): 60 seconds
+(2): 60 seconds
+(3): 60 seconds
+(4): 60 seconds
+(5): 60 seconds
+(6): 20 seconds

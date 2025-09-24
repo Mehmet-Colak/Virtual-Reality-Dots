@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mcolakog\\Documents\\steamvr\\VRDOT\\VRDots Final Final Final\\VRDots Final Final Final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E75D78CD-EE2A-66A0-451F-694BF17E028E}|Assembly-CSharp.csproj|c:\\users\\mcolakog\\documents\\steamvr\\vrdot\\vrdots final final final\\vrdots final final final\\assets\\timestamps.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E75D78CD-EE2A-66A0-451F-694BF17E028E}|Assembly-CSharp.csproj|solutionrelative:assets\\timestamps.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E75D78CD-EE2A-66A0-451F-694BF17E028E}|Assembly-CSharp.csproj|c:\\users\\mcolakog\\documents\\steamvr\\vrdot\\vrdots final final final\\vrdots final final final\\assets\\triggerinputrecorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E75D78CD-EE2A-66A0-451F-694BF17E028E}|Assembly-CSharp.csproj|solutionrelative:assets\\triggerinputrecorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E75D78CD-EE2A-66A0-451F-694BF17E028E}|Assembly-CSharp.csproj|C:\\Users\\mcolakog\\Documents\\steamvr\\VRDOT\\VRDots Final Final Final\\VRDots Final Final Final\\assets\\videocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E75D78CD-EE2A-66A0-451F-694BF17E028E}|Assembly-CSharp.csproj|solutionrelative:assets\\videocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Timestamps.txt",
+              "DocumentMoniker": "C:\\Users\\mcolakog\\Documents\\steamvr\\VRDOT\\VRDots Final Final Final\\VRDots Final Final Final\\Assets\\Timestamps.txt",
+              "RelativeDocumentMoniker": "Assets\\Timestamps.txt",
+              "ToolTip": "C:\\Users\\mcolakog\\Documents\\steamvr\\VRDOT\\VRDots Final Final Final\\VRDots Final Final Final\\Assets\\Timestamps.txt",
+              "RelativeToolTip": "Assets\\Timestamps.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-10-04T04:55:31.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VideoController.cs",
+              "DocumentMoniker": "C:\\Users\\mcolakog\\Documents\\steamvr\\VRDOT\\VRDots Final Final Final\\VRDots Final Final Final\\Assets\\VideoController.cs",
+              "RelativeDocumentMoniker": "Assets\\VideoController.cs",
+              "ToolTip": "C:\\Users\\mcolakog\\Documents\\steamvr\\VRDOT\\VRDots Final Final Final\\VRDots Final Final Final\\Assets\\VideoController.cs",
+              "RelativeToolTip": "Assets\\VideoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T21:05:33.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TriggerInputRecorder.cs",
+              "DocumentMoniker": "C:\\Users\\mcolakog\\Documents\\steamvr\\VRDOT\\VRDots Final Final Final\\VRDots Final Final Final\\Assets\\TriggerInputRecorder.cs",
+              "RelativeDocumentMoniker": "Assets\\TriggerInputRecorder.cs",
+              "ToolTip": "C:\\Users\\mcolakog\\Documents\\steamvr\\VRDOT\\VRDots Final Final Final\\VRDots Final Final Final\\Assets\\TriggerInputRecorder.cs",
+              "RelativeToolTip": "Assets\\TriggerInputRecorder.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwCgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-23T21:05:24.12Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
